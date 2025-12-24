@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cv app</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    
+        <form>
+            <fieldset class="form">
+                <legend> &nbsp &nbsp &nbspJOB APPLICATION FORM</legend>
+                <div class="row">
+                    <label for="">FIRST NAME</label><br />
+                    <input type="text" placeholder="ENTER YOUR FIRST NAME" required pattern="[a-zA-Z ]{2,30}" />
+                </div>
+
+                <div class="row">
+                    <label for="">LAST NAME</label><br />
+                    <input type="text" placeholder="ENTER YOUR LAST NAME" required pattern="[a-zA-Z ]{2,30}"/>
+                </div>
+
+                <div class="row">
+                    <label for="">EMAIL</label><br />
+                    <input type="email" placeholder="xyz@gmail.com" required />
+                </div>
+
+                <div class="row">
+                    <label for="">MOBLIE NUMBER</label><br />
+                    <input type="tel" placeholder="012-345-6789" pattern="[0-9]{10}" required />
+                </div>
+
+                <div class="row">
+                    <label for="">DOB</label><br />
+                    <input type="date" />
+                </div>
+
+                <div class="row">
+                    <label for="">STATE</label><br />
+                    <select name="select">
+                        <option>SELECT</option>
+                        <option>Andhra predesh</option>
+                        <option>Goa</option>
+                        <option>Haryana</option>
+                        <option>Bihar</option>
+                    </select>
+                </div>
+
+
+                <div class="gender_box">
+                    <div class="box">
+                        <label>GENDER</label><br />
+                        <div class="input">
+                            &nbsp&nbsp&nbsp <input type="radio" name="gender"/> MALE &nbsp &nbsp &nbsp;
+                            <input type="radio" name="gender"/>&nbsp&nbspFEMALE &nbsp &nbsp &nbsp
+                            <input type="radio" name="gender"/>&nbsp&nbsp OTHER
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <label>ADDRESS</label><br />
+                        <textarea placeholder="ENTER YOUR ADDRESS"></textarea>
+                    </div>
+
+                    <div class="box">
+                        <label>QUALIFICATION</label><br />
+                        <div class="input">
+                            &nbsp &nbsp;<input type="radio" name="qualification"/> <span>10<sup>TH</sup></span>
+                            &nbsp &nbsp &nbsp &nbsp &nbsp;<input type="radio" name="qualification"/> <span>12<sup>TH</sup></span>
+                            &nbsp &nbsp &nbsp &nbsp &nbsp;<input type="radio" name="qualification"/> <span>UNDER GRADUATED</span>
+                            &nbsp &nbsp &nbsp &nbsp &nbsp;<input type="radio" name="qualification"/> <span>POST GRADUATED</span>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <label>UPLOAD IMAGE</label><br/>
+                        <input type="file" class="input">
+                    </div>
+
+                    <div class="button">
+                        <button class="btn" type="save">SAVE</button>
+                        <button class="btn" type="reset">RESET</button>
+                    </div>
+                </div>
+
+            </fieldset>
+        </form>
+    
+
+</body>
+
+</html>
